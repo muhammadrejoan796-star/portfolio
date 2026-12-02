@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flower Garden - Fresh Flowers</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+
+        <h2 class="logo">🌸 Flower Garden</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-btn">Order Now</a>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            ☰
+        </div>
+
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <!-- LEFT IMAGE -->
+    <div class="hero-image">
+        <img src="data:image/jpeg;base64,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"
+             alt="Beautiful Fresh Flowers">
+    </div>
+
+    <!-- RIGHT TEXT -->
+    <div class="hero-text">
+
+        <h1>
+            ফুলের সৌন্দর্যে
+            <span>সাজুক আপনার প্রতিটি মুহূর্ত</span>
+        </h1>
+
+        <p>
+            ফুল শুধু সৌন্দর্য নয়,
+            ফুল ভালোবাসার নীরব ভাষা।
+            আপনার প্রিয়জনের মুখে হাসি ফোটাতে
+            বেছে নিন আমাদের সতেজ ফুল।
+        </p>
+
+        <a href="#collection" class="order-btn">
+            Order Now 🌷
+        </a>
+
+        <a href="#collection" class="collection-btn">
+            Collection
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+
+    <h2>আমাদের সম্পর্কে</h2>
+
+    <p>
+        ফুলের মাধ্যমে ভালোবাসা প্রকাশ করুন।
+        প্রতিটি ফুলে রয়েছে এক একটি অনুভূতি।
+        আমরা আপনাদের জন্য নিয়ে এসেছি
+        সতেজ, সুন্দর ও বাছাইকৃত ফুল।
+    </p>
+
+    <h3>🌹 ফুল কথা বলে নীরব ভাষায়</h3>
+
+    <p class="poem">
+        ফুলের মাঝে লুকিয়ে আছে ভালোবাসার গান,<br>
+        ফুল দিয়ে জয় করা যায় মানুষের অভিমান।<br>
+        ফুলের মতো সুন্দর হোক প্রতিটি জীবন,<br>
+        ভালোবাসা ছড়িয়ে পড়ুক সবার আপনজন।
+    </p>
+
+</section>
+
+<!-- COLLECTION SECTION -->
+<section class="collection" id="collection">
+
+    <h2>Our Flower Collection</h2>
+
+    <p>আপনার পছন্দের ফুল বেছে নিন</p>
+
+    <div class="flower-container">
+
+        <div class="flower-card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600"
+                 alt="Pink Flowers">
+            <h3>Pink Flowers</h3>
+            <a href="#contact">Order Now</a>
+        </div>
+
+        <div class="flower-card">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600"
+                 alt="Colorful Flowers">
+            <h3>Colorful Flowers</h3>
+            <a href="#contact">Order Now</a>
+        </div>
+
+        <div class="flower-card">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600"
+                 alt="Flower Bouquet">
+            <h3>Beautiful Bouquet</h3>
+            <a href="#contact">Order Now</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+
+    <h2>আমাদের বিশেষ সুবিধা</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="service-icon">🌹</div>
+            <h3>১০০% ফ্রেশ ফুল</h3>
+            <p>
+                ১০০% ফ্রেশ ও বাছাইকৃত ফুল
+                আপনার জন্য যত্নসহকারে সংগ্রহ করা হয়।
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚚</div>
+            <h3>হোম ডেলিভারি</h3>
+            <p>
+                দ্রুত ও নিরাপদ হোম ডেলিভারি
+                অপশন রয়েছে।
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💐</div>
+            <h3>কাস্টম ডিজাইন</h3>
+            <p>
+                কাস্টমাইজড বুকেট ও স্টেজ ডিজাইন
+                করা হয় আপনার পছন্দ অনুযায়ী।
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💰</div>
+            <h3>সাশ্রয়ী মূল্য</h3>
+            <p>
+                সাশ্রয়ী ও স্বচ্ছ মূল্য।
+                কোনো লুকানো খরচ নেই।
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <h2>যোগাযোগ করুন</h2>
+
+    <div class="contact-info">
+
+        <p>📞 Phone: +880 1XXXXXXXXX</p>
+
+        <p>📧 Email: flowershop@gmail.com</p>
+
+        <p>📍 Address: Sathmatha Road,
+            Bogura Sadar, Bangladesh</p>
+
+    </div>
+
+    <a href="tel:+8801XXXXXXXXX" class="order-btn">
+        Call Now ☎
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>🌸 Flower Garden</h3>
+
+    <p>
+        ফুলের সুবাস ছড়িয়ে পড়ুক
+        প্রতিটি মানুষের জীবনে।
+    </p>
+
+    <p>© 2026 Flower Garden. All Rights Reserved.</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+function toggleMenu() {
+
+    const nav = document.getElementById("navLinks");
+
+    nav.classList.toggle("active");
+
+}
+
+</script>
+
+</body>
+</html>
